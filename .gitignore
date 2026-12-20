@@ -1,0 +1,12 @@
+venv310/
+venv/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+dataset/
+my_videos/
+output_videos/
+transfer_learned_model.h5
+notebooks/defi1certif-datasets-fire_big.tar
+notebooks/defi1certif-datasets-fire_medium.tar
